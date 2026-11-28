@@ -19,7 +19,7 @@ def setup_ai_bot():
     
     username = "ai_assistant"
     email = "ai@blog.com"
-    password = 'REDACTED' # Not uses for login really
+    password = os.environ.get('AI_BOT_PASSWORD') # Not uses for login really
     full_name = "AI Assistant"
     
     # 1. Create User
